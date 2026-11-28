@@ -1,4 +1,4 @@
-# Halo ! Semua Aku Meidika 👋
+# Halo semua! Aku Meidika 👋
 ![anime ](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDRuY3dyeHZ2MXRpOWM0YXZ0MDhjMGY2YXdlODQ0ODhoeWltcGxudCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GOHONjvYJFkUJF3bg4/giphy.gif)
 
 
