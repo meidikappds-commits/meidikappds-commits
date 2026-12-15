@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="MEIDIKA futuristic animated banner" />
+<img src="hero.svg" width="100%" alt="MEIDIKA futuristic animated banner" />
 
 <a href="https://github.com/meidika">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=42D9FF&center=true&vCenter=true&width=650&lines=HELLO%2C+WORLD!;I'M+MEIDIKA;INFORMATICS+STUDENT;BUILDING+THE+FUTURE+WITH+CODE" alt="Typing SVG" />
